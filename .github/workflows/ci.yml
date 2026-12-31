@@ -40,6 +40,6 @@ jobs:
       - name: Check that the container serves the site
         run: |
           docker compose up --build --detach
-          curl --silent --retry 10 --retry-connrefused --fail --output /dev/null http://localhost:8080/maths
+          curl --silent --retry 10 --retry-delay 1 --retry-all-errors --fail --output /dev/null http://localhost:8080/maths
           test "$(curl --silent --output /dev/null --write-out '%{redirect_url}' http://localhost:8080/maths/)" = http://localhost:8080/maths
           test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://localhost:8080/nothing-here)" = 404
