@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@font-face {
+	font-family: "Martian Mono Variable";
+	font-weight: 100 800;
+	font-stretch: 75% 112.5%;
+	font-display: swap;
+	src: url("@fontsource-variable/martian-mono/files/martian-mono-latin-standard-normal.woff2")
+		format("woff2");
+}
+
+@font-face {
+	font-family: "Host Grotesk Variable";
+	font-weight: 300 800;
+	font-display: swap;
+	src: url("@fontsource-variable/host-grotesk/files/host-grotesk-latin-wght-normal.woff2")
+		format("woff2");
+}
+
+@theme {
+	--font-sans: "Host Grotesk Variable", system-ui, sans-serif;
+	--font-mono: "Martian Mono Variable", ui-monospace, monospace;
+	--breakpoint-wide: 87.5rem;
+	--spacing-nav: 3rem;
+	--spacing-page: clamp(1rem, 3vw, 3rem);
+}
+
+html {
+	--nav-height: var(--spacing-nav);
+	scroll-padding-top: var(--nav-height);
+	overscroll-behavior-y: none;
+}
+
+:root {
+	background-color: #1a2ac4;
+	color: #fff;
+	color-scheme: dark;
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+@media (width >= 48rem) and (width < 80rem) {
+	html {
+		--nav-height: calc(var(--spacing-nav) * 2);
+	}
+}
+
+body {
+	overflow-x: clip;
+	-webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+	background-color: #fff;
+	color: var(--ground);
+}
+
+:focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: 3px;
+}
+
+[data-letters] {
+	transition: color 0.5s;
+}
+
+[style*="--ink"] {
+	--paper: color-mix(in srgb, var(--ink) 18%, white);
+}
+
+[data-box="paper"],
+[data-box="lead"],
+[data-box="page"] {
+	background-color: var(--paper);
+}
+
+[data-box="screen"] {
+	background-color: color-mix(in srgb, var(--ground) 58%, black);
+}
+
+[data-field="running"] [data-box] {
+	background-color: transparent;
+}
+
+:is([data-box="lead"], [data-box="paper"]) :is(h2, h3, p) {
+	background-color: var(--paper);
+}
+
+[data-field-canvas] {
+	opacity: 0;
+	transition: opacity 0.5s;
+}
+
+[data-field="running"] [data-field-canvas] {
+	opacity: 1;
+}
+
+[data-field="running"] [data-letters] {
+	color: transparent;
+}
+
+@utility pad-page {
+	padding-inline: max(var(--spacing-page), env(safe-area-inset-left));
+}
+
+@utility min-h-below-nav {
+	min-height: calc(100svh - var(--nav-height));
+}
+
+@utility heading-medium {
+	@apply text-3xl font-semibold tracking-[-0.02em] md:text-5xl;
+}
+
+@utility heading-large {
+	@apply text-4xl font-semibold tracking-[-0.03em] md:text-7xl;
+}
+
+@utility chip {
+	@apply block bg-white px-4 py-2.5 font-semibold text-(--ground) hover:underline;
+}
+
+@utility link-thickens {
+	@apply underline decoration-1 underline-offset-4 hover:decoration-2;
+}
+
+@utility text-label {
+	font-family: var(--font-mono);
+	font-size: 0.75rem;
+	font-stretch: 80%;
+	line-height: 1.6;
+}
+
+@utility no-scrollbar {
+	scrollbar-width: none;
+}
+
+@utility slider {
+	appearance: none;
+	height: 1.75rem;
+	width: 100%;
+	cursor: ew-resize;
+	background:
+		linear-gradient(currentColor, currentColor) center / 100% 1px no-repeat;
+
+	&::-webkit-slider-thumb {
+		appearance: none;
+		height: 1.5rem;
+		width: 0.8rem;
+		background: currentColor;
+	}
+
+	&::-moz-range-thumb {
+		height: 1.5rem;
+		width: 0.8rem;
+		border: 0;
+		border-radius: 0;
+		background: currentColor;
+	}
+}

@@ -1,0 +1,59 @@
+name: Suggest something for the list
+description: A book, course, article, paper or tool that helped you learn
+title: "Add: "
+labels: ["list"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: What is it called?
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: by
+    attributes:
+      label: Who made it?
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Where does it belong?
+      options:
+        - maths
+        - theory
+        - algorithms
+        - hardware
+        - systems
+        - networks
+        - programming
+        - compilers
+        - databases
+        - engineering
+        - security
+        - graphics
+        - ai
+        - I am not sure
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it good?
+      description: One or two sentences. What did you understand after it that you did not understand before?
+    validations:
+      required: true
+  - type: checkboxes
+    id: free
+    attributes:
+      label: One check
+      options:
+        - label: It is free to use, without a trial or an account wall
+          required: true

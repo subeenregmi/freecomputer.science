@@ -1,0 +1,1386 @@
+- part: Foundations
+  about: Ideas that hold even without a computer.
+  topics:
+    - name: maths
+      about: "The parts of mathematics that keep turning up: signals, probability and linear algebra."
+      also: mathematics, math, statistics, probability, calculus
+      ideas:
+        - name: Waves add up
+          text: "Any sound or picture is a sum of simple waves."
+        - name: Chance
+          text: "Probability tells you how much to believe after new evidence."
+        - name: Vectors
+          text: "Lists of numbers that move, turn and stretch space."
+        - name: Proof
+          text: "A reason so careful that nobody can argue with it."
+      picks:
+        - "An Interactive Introduction to Fourier Transforms"
+        - "Fourier Series Harmonic Circles"
+        - "Frequency diagrams: a first look at Bayes"
+      companions:
+        - label: Why does this work?
+          title: "An Interactive Introduction to Fourier Transforms"
+        - label: Build it yourself
+          title: "Fourier Series Harmonic Circles"
+      entries:
+        - title: An Interactive Introduction to Fourier Transforms
+          url: https://www.jezzamon.com/fourier/
+          by: Jez Swanson
+          kind: article
+          note: Explains how any signal is a sum of circles, with drawings that you can play with. The program on this page does the same thing.
+          visual: fourier-wave
+
+        - title: An Interactive Guide to the Fourier Transform
+          url: https://betterexplained.com/articles/an-interactive-guide-to-the-fourier-transform/
+          by: Kalid Azad, BetterExplained
+          kind: article
+          note: The same idea without the heavy maths. Compares it to finding the recipe of a smoothie.
+
+        - title: "Frequency diagrams: a first look at Bayes"
+          url: https://www.lesswrong.com/w/frequency-diagram?pathId=61b&lens=frequency-diagrams-a-first-look-at-bayes
+          by: Arbital, hosted by LessWrong
+          kind: article
+          note: Teaches Bayes' rule with pictures of groups of people instead of formulas.
+          visual: bayes-grid
+
+        - title: Fourier Series Harmonic Circles
+          url: https://alexmiller.phd/posts/fourier-series-spinning-circles-visualization/
+          by: Alex Miller
+          kind: article
+          note: How to write the famous animation in which spinning circles draw a picture.
+          visual: epicycles
+
+        - title: Detexify
+          url: https://detexify.kirelabs.org/classify.html
+          by: Daniel Kirsch
+          kind: tool
+          note: Draw a maths symbol with your mouse and get its LaTeX command.
+          show: |-
+            you draw    __
+                       \
+                       /__
+            you get   \sum
+                      \Sigma
+
+    - name: theory
+      about: What can be computed at all, how hard it is, and what never can be.
+      also: computation, computability, complexity, automata, turing machines
+      ideas:
+        - name: Machines
+          text: "One simple machine with a tape can compute anything a computer can."
+        - name: Limits
+          text: "Some questions have no program that always answers them."
+        - name: Cost
+          text: "Some problems explode as they grow. That is what P and NP are about."
+        - name: Functions
+          text: "The lambda calculus builds all of computing from functions alone."
+      picks:
+        - "Quantum Country"
+        - "Alligator Eggs"
+        - "Theory of Computation"
+      companions:
+        - label: See the proof and run other machines
+          title: "The Busy Beaver Challenge"
+      entries:
+        - title: Theory of Computation
+          url: https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/
+          by: Michael Sipser, MIT
+          kind: course
+          teacher: writing
+          note: Lectures on automata, undecidable problems and complexity, by the author of the standard textbook.
+          visual: state-machine
+        - title: Alligator Eggs
+          url: https://worrydream.com/AlligatorEggs/
+          by: Bret Victor
+          kind: article
+          note: A puzzle game about hungry alligators that is secretly the lambda calculus. Good for children and for you.
+          visual: alligators
+
+        - title: The Lambda Calculus for Absolute Dummies
+          url: https://palmstroem.blogspot.com/2012/05/lambda-calculus-for-absolute-dummies.html
+          by: The Palmström blog
+          kind: article
+          note: A gentle walk through the smallest programming language there is, by someone who had to learn it.
+
+        - title: Quantum Country
+          url: https://quantum.country/
+          by: Andy Matuschak and Michael Nielsen
+          kind: book
+          note: An introduction to quantum computing that quizzes you as you read, so that you remember it.
+          visual: qubit
+        - title: The Busy Beaver Challenge
+          url: https://bbchallenge.org/
+          by: The bbchallenge collaboration
+          kind: tool
+          note: The project that proved the machine on this page. Browse millions of tiny Turing machines and watch them run.
+          visual: beaver
+        - title: Who's Watching the Watch Literals?
+          url: https://haz-tech.blogspot.com/2010/08/whos-watching-watch-literals.html
+          by: The Tech Talk blog
+          kind: article
+          note: The clever trick that lets SAT solvers handle problems with millions of clauses.
+
+    - name: algorithms
+      about: Step-by-step ways to solve a problem, and how to tell which way is the fastest.
+      also: data structures, sorting, dsa
+      ideas:
+        - name: Growth
+          text: "Ask how the work grows when the input doubles."
+        - name: Divide
+          text: "Split a problem, solve the halves, and join the answers."
+        - name: Search
+          text: "Explore step by step, and use a good guess to check less."
+        - name: Structure
+          text: "Store data in the right shape, and the work gets small."
+      picks:
+        - "Introduction to A*"
+        - "Algorithms"
+        - "Tetris AI: The (Near) Perfect Bot"
+      companions:
+        - label: Compare ways to find a path
+          title: "Introduction to A*"
+        - label: Step through a search
+          title: "VisuAlgo"
+      entries:
+        - title: Algorithms
+          url: https://jeffe.cs.illinois.edu/teaching/algorithms/
+          by: Jeff Erickson
+          kind: book
+          note: A complete algorithms textbook as a free PDF. Starts at recursion and never talks down to you.
+          visual: merge-sort
+        - title: Introduction to A*
+          url: https://www.redblobgames.com/pathfinding/a-star/introduction.html
+          by: Red Blob Games
+          kind: article
+          note: An interactive article about finding paths on a map. Drag the walls and watch breadth-first search turn into A*.
+          visual: path-search
+
+        - title: VisuAlgo
+          url: https://visualgo.net/en
+          by: Steven Halim
+          kind: tool
+          note: Animations of sorting, trees, graphs and hashing that you can step through with your own data.
+          visual: tree-walk
+        - title: The Algorithms
+          url: https://the-algorithms.com/
+          by: The Algorithms community
+          kind: reference
+          note: Hundreds of algorithms written out in many languages, so that you can compare them line by line.
+          show: |-
+            sorts/quick_sort.py
+            sorts/heap_sort.c
+            searches/binary_search.rs
+            graphs/dijkstra.go
+            strings/kmp.js
+
+        - title: "Tetris AI: The (Near) Perfect Bot"
+          url: https://codemyroad.wordpress.com/2013/04/14/tetris-ai-the-near-perfect-player/
+          by: Yiyuan Lee
+          kind: article
+          note: Builds a program that plays Tetris almost forever, with four simple rules and a genetic algorithm.
+          visual: tetris
+
+        - title: Chess Programming Wiki
+          url: https://www.chessprogramming.org/Main_Page
+          by: The chess programming community
+          kind: reference
+          note: Everything that people know about making a computer play chess, from board layouts to search.
+          visual: knight
+- part: Machines
+  about: What is really there, under every program.
+  topics:
+    - name: hardware
+      about: Switches, gates, processors, and the instructions that they understand.
+      also: computer architecture, cpu, assembly, electronics
+      ideas:
+        - name: Gates
+          text: "Everything is built from tiny switches that say yes or no."
+        - name: Memory
+          text: "Gates in a loop remember one bit. Billions of bits are your RAM."
+        - name: The cycle
+          text: "Fetch an instruction, do it, and go to the next one."
+        - name: Speed
+          text: "A fast chip starts the next step early, and guesses when it must."
+      picks:
+        - "Build an 8-bit computer"
+        - "Nand to Tetris"
+        - "Guide to Making a CHIP-8 Emulator"
+      companions:
+        - label: See how real processors use instructions
+          title: "Software Optimization Resources"
+        - label: Build a computer from gates
+          title: "Nand to Tetris"
+      entries:
+        - title: Nand to Tetris
+          url: https://www.nand2tetris.org/
+          by: Noam Nisan and Shimon Schocken
+          kind: course
+          teacher: pointing
+          note: You build a computer from one kind of logic gate, then write the software that runs on it.
+          visual: nand-gate
+        - title: Build an 8-bit computer
+          url: https://eater.net/8bit
+          by: Ben Eater
+          kind: video
+          note: Watch a working processor come together on breadboards, one wire at a time.
+          visual: bus-lights
+        - title: Ken Shirriff's blog
+          url: https://www.righto.com/
+          by: Ken Shirriff
+          kind: blog
+          note: Old chips opened up, photographed, and explained transistor by transistor.
+
+        - title: NASM Assembly Language Tutorials
+          url: https://asmtutor.com/
+          by: asmtutor.com
+          kind: course
+          teacher: explaining
+          note: Short lessons in x86 assembly on Linux, from hello world to a small web server.
+          show: |-
+            global _start
+            _start:
+              mov edx, 13
+              mov ecx, msg
+              mov ebx, 1
+              mov eax, 4
+              int 80h
+
+        - title: Guide to Making a CHIP-8 Emulator
+          url: https://tobiasvl.github.io/blog/write-a-chip-8-emulator/
+          by: Tobias V. Langhoff
+          kind: article
+          note: Your first emulator. Explains every instruction of a tiny 1970s machine without writing the code for you.
+          visual: pong
+
+        - title: The Art of Assembly
+          url: https://art-of-assembly.net/
+          by: Randall Hyde
+          kind: book
+          note: The big classic on assembly language, by the author of the original edition.
+          show: |-
+            strlen proc
+              mov rax, -1
+            next:
+              inc rax
+              cmp byte ptr [rcx+rax], 0
+              jne next
+              ret
+            strlen endp
+
+        - title: NASM Tutorial
+          url: https://cs.lmu.edu/~ray/notes/nasmtutorial/
+          by: Ray Toal
+          kind: article
+          note: One long page that teaches 64-bit assembly by example.
+
+        - title: How x86_64 Addresses Memory
+          url: https://blog.yossarian.net/2020/06/13/How-x86_64-addresses-memory
+          by: William Woodruff
+          kind: article
+          note: Every way that an instruction can point at memory, and when a compiler picks which.
+
+        - title: 6502 Introduction
+          url: https://web.archive.org/web/20210909190432/http://www.obelisk.me.uk/6502/
+          by: Andrew Jacobs
+          kind: article
+          note: The processor inside the Apple II and the NES, explained. A saved copy of a lost page.
+
+        - title: x86 and amd64 Instruction Reference
+          url: https://www.felixcloutier.com/x86/
+          by: Félix Cloutier
+          kind: reference
+          note: Every x86 instruction on its own page. Faster to search than Intel's manual.
+          show: |-
+            LEA r64, m
+              store the address of m
+
+            lea rax, [rdi + rdi*4]
+            ; rax = rdi * 5
+
+        - title: Software Optimization Resources
+          url: https://www.agner.org/optimize/
+          by: Agner Fog
+          kind: reference
+          note: Manuals on how fast each instruction really is, and how to write code that the processor likes.
+          visual: cycles
+        - title: RISCV-BOOM
+          url: https://docs.boom-core.org/en/latest/index.html
+          by: UC Berkeley
+          kind: reference
+          note: The documentation of an open out-of-order processor. Read how a modern core works from the inside.
+          visual: out-of-order
+    - name: systems
+      about: "Operating systems, memory and processes: the software that every other program stands on."
+      also: operating systems, os, linux, unix, kernel
+      ideas:
+        - name: Processes
+          text: "Each program thinks that it has the whole computer."
+        - name: Memory
+          text: "The system gives each program its own map of memory."
+        - name: Files
+          text: "Names and folders, on a disk that only knows numbered blocks."
+        - name: System calls
+          text: "A program asks the kernel before it touches the outside world."
+      picks:
+        - "Operating Systems: Three Easy Pieces"
+        - "Operating System Engineering"
+        - "What Every Programmer Should Know About Memory"
+      companions:
+        - label: Read about CPU scheduling
+          title: "Operating Systems: Three Easy Pieces"
+        - label: Work on a small Unix kernel
+          title: "Operating System Engineering"
+      entries:
+        - title: "Operating Systems: Three Easy Pieces"
+          url: https://pages.cs.wisc.edu/~remzi/OSTEP/
+          by: Remzi Arpaci-Dusseau and Andrea Arpaci-Dusseau
+          kind: book
+          note: A full operating systems textbook in short chapters. Covers how one machine runs many programs, and how files survive a crash.
+          visual: time-sharing
+        - title: 'Putting the "You" in CPU'
+          url: https://cpu.land/
+          by: Lexi Mattick and Hack Club
+          kind: article
+          note: What happens between running a program and the processor doing it. Clear, funny, and drawn by hand.
+
+        - title: Operating System Engineering
+          url: https://pdos.csail.mit.edu/6.1810/
+          by: MIT 6.1810
+          kind: course
+          teacher: drawing
+          note: MIT's course on xv6, a small Unix. You add system calls, page tables and locks to a working kernel.
+          visual: page-table
+        - title: Writing an OS in Rust
+          url: https://os.phil-opp.com/
+          by: Philipp Oppermann
+          kind: blog
+          note: A series of posts that goes from an empty file to a small kernel with interrupts, paging and a heap.
+
+        - title: SadServers
+          url: https://sadservers.com/
+          by: SadServers
+          kind: exercises
+          note: Broken Linux servers in your browser. Each one has something wrong, and you have to fix it.
+          show: |-
+            $ curl localhost
+            connection refused
+            $ systemctl status nginx
+            failed
+            $ nginx -t
+            unexpected ";" in line 5
+
+        - title: Linux Insides
+          url: https://github.com/0xAX/linux-insides
+          by: Alexander Kuleshov
+          kind: book
+          note: How the Linux kernel boots and works, one source file at a time.
+          show: |-
+            // arch/x86/boot/main.c
+            void main(void)
+            {
+              copy_boot_params();
+              console_init();
+              init_heap();
+              go_to_protected_mode();
+            }
+
+        - title: Linux From Scratch
+          url: https://www.linuxfromscratch.org/lfs/
+          by: Gerard Beekmans and the LFS team
+          kind: book
+          note: Build your own Linux system by compiling every single part of it.
+          show: |-
+            $ tar -xf binutils.tar.xz
+            $ mkdir -v build
+            $ cd build
+            $ ../configure --prefix=...
+            $ make
+            $ make install
+
+        - title: OSDev Wiki
+          url: https://wiki.osdev.org/Main_Page
+          by: The OSDev community
+          kind: reference
+          note: The place where people who write operating systems keep their notes.
+          show: |-
+            GDT   segments
+            IDT   interrupts
+            PIC   0x20, 0xA0
+            PIT   1193182 Hz
+            VGA   0xB8000
+            PS/2  0x60
+
+        - title: Bran's Kernel Development Tutorial
+          url: http://www.osdever.net/bkerndev/Docs/title.htm
+          by: Brandon Friesen
+          kind: article
+          note: "A first kernel in C: it boots, prints to the screen, and reads the keyboard."
+
+        - title: Boot Naked Linux
+          url: https://nick.zoic.org/art/boot-naked-linux/
+          by: Nick Moore
+          kind: article
+          note: What is left when you boot Linux with one program and nothing else.
+
+        - title: The Shell is a Program
+          url: https://belkadan.com/blog/2024/12/The-Shell-is-a-Program/
+          by: Jordan Rose
+          kind: article
+          note: The terminal, the shell and the command are three different things. This sorts them out.
+
+        - title: What Every Programmer Should Know About Memory
+          url: https://people.freebsd.org/~lstewart/articles/cpumemory.pdf
+          by: Ulrich Drepper
+          kind: paper
+          note: Why the same loop can run many times slower when you walk the array the other way. Long, deep, and worth it.
+          visual: memory-walk
+
+        - title: Linux Kernel and Driver Development
+          url: https://bootlin.com/doc/training/linux-kernel/linux-kernel-slides.pdf
+          by: Bootlin
+          kind: course
+          teacher: teaching
+          note: The full slides of a professional course on writing Linux drivers.
+          show: |-
+            static int __init hi(void)
+            {
+              pr_info("Hello, kernel");
+              return 0;
+            }
+
+            module_init(hi);
+
+        - title: Nix Pills
+          url: https://nixos.org/guides/nix-pills/00-preface.html
+          by: Luca Bruno
+          kind: book
+          note: Explains Nix, a different way to install software, by building it up from nothing.
+          show: |-
+            nix-repl> a = 3
+            nix-repl> b = 4
+            nix-repl> if a > b
+              then "yes" else "no"
+            "no"
+
+        - title: Filesystem Hierarchy Standard
+          url: https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html
+          by: The Linux Foundation
+          kind: reference
+          note: The document that says what belongs in /etc, /usr and /var, and why.
+          visual: file-tree
+    - name: networks
+      about: How computers find each other and pass messages along, even when part of the road is broken.
+      also: networking, internet, tcp, http
+      ideas:
+        - name: Packets
+          text: "A message is cut into small pieces that travel on their own."
+        - name: Addresses
+          text: "Names become numbers, and each router passes a packet one step closer."
+        - name: Repair
+          text: "TCP sends lost pieces again, so the message arrives whole."
+        - name: Secrets
+          text: "TLS lets two strangers agree on a key in public."
+      picks:
+        - "High Performance Browser Networking"
+        - "Beej's Guide to Network Programming"
+        - "The Illustrated TLS 1.3 Connection"
+      companions:
+        - label: Read how TCP responds to packet loss
+          title: "High Performance Browser Networking"
+        - label: Write a program that uses sockets
+          title: "Beej's Guide to Network Programming"
+      entries:
+        - title: Beej's Guide to Network Programming
+          url: https://beej.us/guide/bgnet/
+          by: 'Brian "Beej Jorgensen" Hall'
+          kind: book
+          note: Teaches you to write programs that talk over the internet, using sockets in C. Friendly, funny, and the usual place to start.
+          visual: sockets
+        - title: How the Web Works
+          url: https://github.com/vasanthk/how-web-works
+          by: Vasanth Krishnamoorthy
+          kind: article
+          note: Everything that happens after you type an address and press enter, from the key press to the page.
+
+        - title: High Performance Browser Networking
+          url: https://hpbn.co/
+          by: Ilya Grigorik
+          kind: book
+          note: Explains what TCP, TLS, HTTP and WebRTC do between a click and a page, and how to make each one faster.
+          visual: handshake
+        - title: The Illustrated TLS 1.3 Connection
+          url: https://tls13.xargs.org/
+          by: Michael Driscoll
+          kind: article
+          note: One real encrypted connection, with every byte on screen and an explanation next to it.
+          visual: key-exchange
+
+        - title: Linux IP Networking
+          url: https://www.cs.unh.edu/cnrg/people/gherrin/linux-net.html
+          by: Glenn Herrin
+          kind: paper
+          note: Follows one packet through the source code of an early Linux kernel.
+
+- part: Software
+  about: How people tell machines what to do.
+  topics:
+    - name: programming
+      about: Learning to write programs, one language at a time.
+      also: coding, learn to code, beginner
+      ideas:
+        - name: Values
+          text: "Give things names, and change them step by step."
+        - name: Functions
+          text: "Wrap an idea once, and use it everywhere."
+        - name: Types
+          text: "Say what a thing is, and the computer finds your mistakes."
+        - name: Reading
+          text: "You read code far more often than you write it."
+      picks:
+        - "The Rust Programming Language"
+        - "The Python Tutorial"
+        - "Structure and Interpretation of Computer Programs"
+      companions:
+        - label: Learn by solving small problems
+          title: "Nifty Assignments"
+        - label: Get started
+          title: "The Python Tutorial"
+          choice: Python
+        - label: Get started
+          title: "The Modern JavaScript Tutorial"
+          choice: JavaScript
+        - label: Get started
+          title: "Beej's Guide to C Programming"
+          choice: C
+        - label: Get started
+          title: "A Tour of Go"
+          choice: Go
+        - label: Get started
+          title: "The Rust Programming Language"
+          choice: Rust
+        - label: Get started
+          title: "Learn You a Haskell for Great Good!"
+          choice: Haskell
+      entries:
+        - title: The Python Tutorial
+          url: https://docs.python.org/3/tutorial/index.html
+          by: The Python Software Foundation
+          kind: course
+          teacher: gesturing
+          note: The official introduction to Python. A good first language, and a good first page.
+          show: |-
+            >>> squares = [1, 4, 9, 16]
+            >>> squares[-1]
+            16
+            >>> [x**2 for x in range(4)]
+            [0, 1, 4, 9]
+
+        - title: The Modern JavaScript Tutorial
+          url: https://javascript.info/
+          by: Ilya Kantor
+          kind: course
+          teacher: writing
+          note: JavaScript from the first line to the browser, with small tasks after each chapter.
+          show: |-
+            function sayHi(name) {
+              let phrase = "Hello, ";
+              alert(phrase + name);
+            }
+
+            sayHi("John");
+
+        - title: A Tour of Go
+          url: https://go.dev/tour/list
+          by: The Go team
+          kind: exercises
+          note: Learn Go inside your browser. Read a little, change the code, run it.
+          show: |-
+            package main
+
+            import "fmt"
+
+            func main() {
+              defer fmt.Println("world")
+              fmt.Println("hello")
+            }
+
+        - title: Beej's Guide to C Programming
+          url: https://beej.us/guide/bgc/html/split/
+          by: 'Brian "Beej Jorgensen" Hall'
+          kind: book
+          note: A friendly and complete book on C, pointers included.
+          visual: pointer
+        - title: Structure and Interpretation of Computer Programs
+          url: https://sarabander.github.io/sicp/
+          by: Harold Abelson and Gerald Jay Sussman
+          kind: book
+          note: The classic MIT textbook on how to think about programs, in an HTML edition that reads well on a screen.
+          visual: recursion
+        - title: The Rust Programming Language
+          url: https://doc.rust-lang.org/book/
+          by: Steve Klabnik, Carol Nichols and Chris Krycho
+          kind: book
+          note: The official book. Teaches ownership, the idea that makes Rust different.
+          visual: ownership
+        - title: Learn You a Haskell for Great Good!
+          url: https://learnyouahaskell.github.io/chapters.html
+          by: Miran Lipovača
+          kind: book
+          note: Functional programming with drawings and jokes. It changes how you think about loops.
+          visual: quick-sort
+        - title: Learn Web Development
+          url: https://developer.mozilla.org/en-US/docs/Learn_web_development
+          by: MDN
+          kind: course
+          teacher: drawing
+          note: HTML, CSS and JavaScript in the right order, from the people who document the web.
+          visual: web-page
+        - title: RegexOne
+          url: https://regexone.com/
+          by: RegexOne
+          kind: exercises
+          note: Regular expressions in short lessons that you solve as you go.
+          show: |-
+            abcdefg   match
+            abcde     match
+            abc       match
+
+            > abc\w*
+
+        - title: Flexbox Froggy
+          url: https://flexboxfroggy.com/
+          by: Codepip
+          kind: exercises
+          note: A game that teaches CSS layout by moving frogs onto lily pads.
+          visual: flexbox
+        - title: Nifty Assignments
+          url: https://nifty.stanford.edu/
+          by: Stanford and many teachers
+          kind: exercises
+          note: The best homework that computer science teachers have ever set, free to try.
+          show: |-
+            count the words in a book:
+
+            the    ################
+            and    ##########
+            whale  ####
+
+        - title: The Lost Art of Structure Packing
+          url: http://www.catb.org/esr/structure-packing/
+          by: Eric S. Raymond
+          kind: article
+          note: Why the order of the fields in a C struct changes its size.
+
+        - title: Clockwise/Spiral Rule
+          url: https://c-faq.com/decl/spiral.anderson.html
+          by: David Anderson
+          kind: article
+          note: One trick that lets you read any C declaration out loud.
+
+        - title: comp.lang.c FAQ
+          url: https://c-faq.com/
+          by: Steve Summit
+          kind: reference
+          note: Every question that people ask about C, answered properly.
+          show: |-
+            Q: i = i++;
+            A: undefined
+
+            Q: char a[] is the same
+               as char *a, right?
+            A: Not at all.
+
+        - title: Go's Declaration Syntax
+          url: https://go.dev/blog/declaration-syntax
+          by: Rob Pike
+          kind: article
+          note: Why Go writes types after names, and what C got wrong.
+
+        - title: A Gentle Introduction to Rust
+          url: https://stevedonovan.github.io/rust-gentle-intro/readme.html
+          by: Steve Donovan
+          kind: book
+          note: A shorter way into Rust for people who already write code.
+          show: |-
+            let text = "hello dolly";
+            let caps: String = text
+              .split_whitespace()
+              .map(|w| w.to_uppercase())
+              .collect();
+
+        - title: Intermediate Python
+          url: https://book.pythontips.com/en/latest/index.html
+          by: Yasoob Khalid
+          kind: book
+          note: Generators, decorators and the other things that come after the basics.
+          show: |-
+            def fibonacci(n):
+              a, b = 0, 1
+              for _ in range(n):
+                yield a
+                a, b = b, a + b
+
+            for x in fibonacci(6):
+              print(x)
+
+        - title: Every Dunder Method in Python
+          url: https://www.pythonmorsels.com/every-dunder-method/
+          by: Trey Hunner
+          kind: reference
+          note: Every double-underscore method, grouped by what it lets your class do.
+          show: |-
+            x + y     __add__
+            x == y    __eq__
+            len(x)    __len__
+            x[0]      __getitem__
+            with x:   __enter__
+
+        - title: cppreference
+          url: https://en.cppreference.com/
+          by: The C++ community
+          kind: reference
+          note: The reference for C and C++. Keep it open.
+          show: |-
+            template<class RandomIt>
+            void sort(RandomIt first,
+                      RandomIt last);
+
+            // O(N log N) comparisons
+
+    - name: compilers
+      about: "How text becomes a running program: parsers, compilers, linkers and types."
+      also: programming languages, interpreters, parsing
+      ideas:
+        - name: Tokens
+          text: "Cut the text into words and signs."
+        - name: Trees
+          text: "Put the words in a tree that shows what belongs together."
+        - name: Checks
+          text: "Make sure that the pieces fit before anything runs."
+        - name: Code
+          text: "Turn the tree into steps that the machine knows."
+      picks:
+        - "Crafting Interpreters"
+        - "Compiler Explorer"
+        - "The Most Thoroughly Commented Linker Script"
+      companions:
+        - label: Build an interpreter
+          title: "Crafting Interpreters"
+        - label: Inspect compiler output
+          title: "Compiler Explorer"
+      entries:
+        - title: Crafting Interpreters
+          url: https://craftinginterpreters.com/
+          by: Robert Nystrom
+          kind: book
+          note: You build one programming language twice, first in a simple way and then in a fast one. Every line of code is in the book.
+          visual: syntax-tree
+        - title: Compiler Explorer
+          url: https://godbolt.org/
+          by: Matt Godbolt
+          kind: tool
+          note: Type code on the left and see the machine instructions that a compiler makes from it on the right.
+          show: |-
+            int square(int n) {
+              return n * n;
+            }
+
+            square(int):
+              imul edi, edi
+              mov  eax, edi
+              ret
+
+        - title: ELF Hello World
+          url: https://cirosantilli.com/elf-hello-world
+          by: Ciro Santilli
+          kind: article
+          note: Takes the smallest Linux program apart, byte by byte.
+
+        - title: The Most Thoroughly Commented Linker Script
+          url: https://blog.thea.codes/the-most-thoroughly-commented-linker-script/
+          by: Thea Flowers
+          kind: article
+          note: A real linker script with every line explained. The step between compiling and running.
+          visual: linker
+
+        - title: Linux x86 Program Start Up
+          url: http://dbp-consulting.com/tutorials/debugging/linuxProgramStartup.html
+          by: Patrick Horgan
+          kind: article
+          note: How do we get to main()? Everything that runs before your first line does.
+
+    - name: databases
+      about: How to store data, find it again quickly, and agree on it when something fails.
+      also: sql, storage, distributed systems
+      ideas:
+        - name: Tables
+          text: "Store each fact once, and join the tables when you ask."
+        - name: Indexes
+          text: "A sorted copy finds one row without reading them all."
+        - name: Transactions
+          text: "All of it happens, or none of it does."
+        - name: Agreement
+          text: "Many machines keep one truth, also when some of them fail."
+      picks:
+        - "The Secret Lives of Data: Raft"
+        - "CS50's Introduction to Databases with SQL"
+        - "Use The Index, Luke"
+      companions:
+        - label: See how SQL uses indexes
+          title: "Use The Index, Luke"
+        - label: Build a B-tree in C
+          title: "Let's Build a Simple Database"
+      entries:
+        - title: Use The Index, Luke
+          url: https://use-the-index-luke.com/
+          by: Markus Winand
+          kind: book
+          note: Explains database indexes to people who write SQL, so that slow queries stop being a mystery.
+          visual: index-search
+        - title: CS50's Introduction to Databases with SQL
+          url: https://cs50.harvard.edu/sql/
+          by: Harvard
+          kind: course
+          teacher: gesturing
+          note: Harvard's course on SQL, from the first query to a database you design.
+          visual: table-filter
+        - title: PostgreSQL Tutorial
+          url: https://neon.com/postgresql/tutorial
+          by: Neon
+          kind: course
+          teacher: pointing
+          note: Short lessons on the most loved open database, with examples to copy and run.
+          show: |-
+            CREATE TABLE film (
+              id    SERIAL PRIMARY KEY,
+              title VARCHAR(255) NOT NULL
+            );
+
+            SELECT * FROM film;
+
+        - title: Let's Build a Simple Database
+          url: https://cstack.github.io/db_tutorial/
+          by: Connor Stack
+          kind: article
+          note: A step-by-step tutorial that writes a small copy of SQLite in C, including the B-tree.
+
+        - title: "The Secret Lives of Data: Raft"
+          url: https://thesecretlivesofdata.com/raft/
+          by: Ben Johnson
+          kind: article
+          note: A click-through animation of Raft, the way a group of servers agrees on one answer.
+          visual: raft
+
+        - title: Jepsen Analyses
+          url: https://jepsen.io/analyses
+          by: Kyle Kingsbury
+          kind: blog
+          note: Test reports on famous databases. Each one compares what the database promises with what it does when the network breaks.
+
+    - name: engineering
+      about: Building software with other people, and keeping it alive.
+      also: software design, testing, architecture
+      ideas:
+        - name: History
+          text: "Keep every version, so that you can always go back."
+        - name: Tests
+          text: "Small programs that check the big one."
+        - name: Simple design
+          text: "Make the next change easy."
+        - name: People
+          text: "Write for the person who reads it after you."
+      picks:
+        - "Refactoring and Design Patterns"
+        - "Laws of UX"
+        - "Vim Cheat Sheet"
+      companions:
+        - label: Read how a team names commits
+          title: "Conventional Commits"
+      entries:
+        - title: Refactoring and Design Patterns
+          url: https://refactoring.guru/
+          by: Alexander Shvets
+          kind: reference
+          note: What makes code hard to change, and the patterns that help. Clear pictures for each one.
+          visual: decorator
+        - title: Makefile Tutorial by Example
+          url: https://makefiletutorial.com/
+          by: Chase Lambert
+          kind: article
+          note: Everything you need to know about make, in examples you can run.
+
+        - title: gdb Tutorial
+          url: https://www.cs.cmu.edu/~gilpin/tutorial/
+          by: Andrew Gilpin
+          kind: article
+          note: Find a real bug in a small program with a debugger, step by step.
+
+        - title: Conventional Commits
+          url: https://www.conventionalcommits.org/en/v1.0.0/
+          by: The Conventional Commits community
+          kind: reference
+          note: A simple format for commit messages that people and programs can both read.
+          show: |-
+            feat(auth): add a login page
+            fix: stop the double charge
+            docs: explain the setup
+            feat!: drop the old API
+
+        - title: Conventional Comments
+          url: https://conventionalcomments.org/
+          by: Paul Slaughter
+          kind: reference
+          note: Small labels that make code review comments kinder and clearer.
+          show: |-
+            suggestion: use a map here
+            question: can this be null?
+            praise: lovely test!
+            nitpick: one space too many
+
+        - title: Functional Options for Friendly APIs
+          url: https://dave.cheney.net/2014/10/17/functional-options-for-friendly-apis
+          by: Dave Cheney
+          kind: article
+          note: How to design a function that can grow new options without breaking anyone.
+
+        - title: Premature Design Is Not Design
+          url: https://articles.pragdave.me/p/premature-design-is-not-design
+          by: Dave Thomas
+          kind: article
+          note: Why deciding everything first makes software worse, by a co-author of The Pragmatic Programmer.
+
+        - title: 21 Lessons From 14 Years at Google
+          url: https://addyosmani.com/blog/21-lessons/
+          by: Addy Osmani
+          kind: article
+          note: What one engineer learned about code, people and careers.
+
+        - title: Google Style Guides
+          url: https://google.github.io/styleguide/
+          by: Google
+          kind: reference
+          note: How Google writes code in each language, with the reasons.
+          show: |-
+            def fetch_rows(table, keys):
+              """Fetches rows.
+
+              Args:
+                table: an open table.
+                keys: the keys to fetch.
+              """
+
+        - title: Autotools Tutorial
+          url: https://www.lrde.epita.fr/~adl/autotools.html
+          by: Alexandre Duret-Lutz
+          kind: course
+          teacher: explaining
+          note: What ./configure && make install really does, in very patient slides.
+          show: |-
+            $ autoreconf --install
+            $ ./configure
+            checking for gcc... gcc
+            $ make
+            $ ./hello
+            Hello World!
+
+        - title: Vim Cheat Sheet
+          url: https://vim.rtorr.com/
+          by: Richard Torruellas
+          kind: reference
+          note: Every Vim command that you will actually use, on one page.
+          visual: vim-keys
+        - title: Laws of UX
+          url: https://lawsofux.com/
+          by: Jon Yablonski
+          kind: reference
+          note: Short rules about how people behave in front of a screen.
+          visual: targets
+        - title: You and Your Research
+          url: https://www.cs.virginia.edu/~robins/YouAndYourResearch.html
+          by: Richard Hamming
+          kind: article
+          note: A famous talk on how to do work that matters.
+
+- part: Frontiers
+  about: What you can do with all of it.
+  topics:
+    - name: security
+      about: How to keep secrets, prove who you are, and find the holes before someone else does.
+      also: cryptography, hacking, ctf, infosec
+      ideas:
+        - name: Input
+          text: "Never trust what comes in. Most attacks start there."
+        - name: Memory
+          text: "Write past the end of a box, and you can take over the program."
+        - name: Cryptography
+          text: "Maths that keeps a secret, also when everyone sees the message."
+        - name: Attackers
+          text: "Think like one, and ask what breaks first."
+      picks:
+        - "pwn.college"
+        - "The Cryptopals Crypto Challenges"
+        - "Zero Knowledge Proofs"
+      companions:
+        - label: Read how software can inherit trust
+          title: "Reflections on Trusting Trust"
+      entries:
+        - title: "OverTheWire: Bandit"
+          url: https://overthewire.org/wargames/bandit/
+          by: OverTheWire
+          kind: exercises
+          note: A game for complete beginners. Each level hides the password to the next one on a real Linux server.
+          show: |-
+            $ ssh bandit0@bandit.labs
+              .overthewire.org -p 2220
+
+            bandit0@bandit:~$ ls
+            readme
+            bandit0@bandit:~$ cat readme
+
+        - title: The Cryptopals Crypto Challenges
+          url: https://cryptopals.com/
+          by: Thomas Ptacek, Sean Devlin, Alex Balducci and Marcin Wielgoszewski
+          kind: exercises
+          note: Programming problems that teach cryptography by having you break it. Starts with a one-byte XOR and ends with real attacks.
+          visual: xor-bits
+        - title: pwn.college
+          url: https://pwn.college/
+          by: Arizona State University
+          kind: exercises
+          note: Hundreds of hacking challenges in a Linux machine inside your browser, from first commands to kernel exploits.
+          visual: overflow
+        - title: CyLab Security Academy
+          url: https://learn.cylabacademy.org/
+          by: Carnegie Mellon University
+          kind: exercises
+          note: The new home of picoCTF. Hundreds of hacking challenges, from very first steps to competition level.
+          show: |-
+            $ file mystery
+            mystery: PNG image data
+            $ strings mystery | grep pico
+            picoCTF{...}
+
+        - title: Web Security Academy
+          url: https://portswigger.net/web-security
+          by: PortSwigger
+          kind: course
+          teacher: writing
+          note: Lessons on every common web vulnerability. Each one comes with a live site that you are allowed to attack.
+          show: |-
+            GET /filter?category=
+              Gifts'+OR+1=1--
+
+            SELECT * FROM products
+            WHERE category = 'Gifts'
+            OR 1=1
+
+        - title: Bobby Tables
+          url: https://bobby-tables.com/
+          by: The Bobby Tables project
+          kind: reference
+          note: How to stop SQL injection, in every language, named after a comic.
+          show: |-
+            // never
+            "... name = '" + name + "'"
+
+            // always
+            execute("SELECT * FROM t
+              WHERE name = ?", name)
+
+        - title: Reflections on Trusting Trust
+          url: https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf
+          by: Ken Thompson
+          kind: paper
+          note: Three pages from 1984 that show how a compiler can hide a backdoor that no source code reveals.
+
+        - title: Smashing the Stack for Fun and Profit
+          url: https://phrack.org/issues/49/14
+          by: Aleph One
+          kind: article
+          note: The 1996 article that explained buffer overflows to everyone. Read it for how a program's memory really works.
+
+        - title: Zero Knowledge Proofs
+          url: https://rdi.berkeley.edu/zk-learning/
+          by: UC Berkeley
+          kind: course
+          teacher: turning
+          note: How to prove that you know something without saying what it is. Lectures from the people who invented parts of it.
+          visual: proof-cave
+        - title: pwnable.tw
+          url: https://pwnable.tw/
+          by: pwnable.tw
+          kind: exercises
+          note: Hard exploitation challenges, for when the others get easy.
+          show: |-
+            Start        100 pts
+            orw          100 pts
+            calc         150 pts
+            dubblesort   200 pts
+
+            $ python3 exploit.py
+
+        - title: VulnHub
+          url: https://www.vulnhub.com/
+          by: VulnHub
+          kind: exercises
+          note: Whole machines that are broken on purpose, to download and break into at home.
+          visual: port-scan
+        - title: Valorant's Guarded Regions
+          url: https://reversing.info/posts/guardedregions/
+          by: Xyrem
+          kind: article
+          note: Takes apart how a game's anti-cheat hides its memory.
+
+        - title: Project Zero
+          url: https://projectzero.google/
+          by: Google
+          kind: blog
+          note: Long and exact stories of real vulnerabilities, written by the researchers who found them.
+
+        - title: CTFtime
+          url: https://ctftime.org/
+          by: The CTFtime team
+          kind: reference
+          note: When the next hacking competition is, and how teams solved the last ones.
+          visual: scoreboard
+    - name: graphics
+      about: "How numbers become pictures: rays, triangles, shaders and light."
+      also: rendering, shaders, games, webgl
+      ideas:
+        - name: Triangles
+          text: "A game world is triangles, millions of them."
+        - name: Rays
+          text: "Follow the light backwards, from your eye to the lamp."
+        - name: Shaders
+          text: "A tiny program that runs once for every pixel."
+        - name: Cameras
+          text: "Matrices move the world in front of the lens."
+      picks:
+        - "How DOOM Fire Was Done"
+        - "Ray Tracing in One Weekend"
+        - "A Primer on Bézier Curves"
+      companions:
+        - label: Build a ray tracer
+          title: "Ray Tracing in One Weekend"
+        - label: Read the maths behind an ASCII donut
+          title: "Donut math: how donut.c works"
+      entries:
+        - title: Ray Tracing in One Weekend
+          url: https://raytracing.github.io/
+          by: Peter Shirley, Trevor David Black and Steve Hollasch
+          kind: book
+          note: Goes from an empty C++ file to a realistic picture of glass spheres in a few short chapters.
+          visual: ray-sphere
+        - title: Scratchapixel
+          url: https://www.scratchapixel.com/index.html
+          by: Scratchapixel
+          kind: book
+          note: Computer graphics from the very beginning, with all of the maths worked out.
+          visual: ray-hit
+        - title: The Book of Shaders
+          url: https://thebookofshaders.com/
+          by: Patricio Gonzalez Vivo and Jen Lowe
+          kind: book
+          note: Teaches the small programs that colour every pixel, with a live editor on each page.
+          visual: shader-field
+        - title: Learn OpenGL
+          url: https://learnopengl.com/
+          by: Joey de Vries
+          kind: book
+          note: From opening a window to realistic lighting, in small steps with working code.
+          visual: cube
+        - title: Raycasting
+          url: https://lodev.org/cgtutor/raycasting.html
+          by: Lode Vandevenne
+          kind: article
+          note: Build the 3D engine of Wolfenstein in one evening.
+
+        - title: A Primer on Bézier Curves
+          url: https://pomax.github.io/bezierinfo/
+          by: Pomax
+          kind: book
+          note: Everything about the curves inside every font and logo, with drawings that you can drag.
+          visual: bezier
+        - title: "Donut math: how donut.c works"
+          url: https://www.a1k0n.net/2011/07/20/donut-math.html
+          by: Andy Sloane
+          kind: article
+          note: Explains the famous C program that draws a spinning donut in text, and the trigonometry behind it.
+          visual: donut
+
+        - title: How DOOM Fire Was Done
+          url: https://fabiensanglard.net/doom_fire_psx/index.html
+          by: Fabien Sanglard
+          kind: article
+          note: A fire effect in twenty lines of code. Write it tonight.
+          visual: fire
+
+        - title: opengl-tutorial.org
+          url: http://www.opengl-tutorial.org/
+          by: opengl-tutorial.org
+          kind: course
+          teacher: drawing
+          note: OpenGL from the first triangle, in short lessons.
+          visual: triangle
+        - title: Understanding the View Matrix
+          url: https://www.3dgep.com/understanding-the-view-matrix/
+          by: Jeremiah van Oosten
+          kind: article
+          note: How a 3D camera works, and where its sixteen numbers come from.
+
+        - title: Rigid Body Collisions
+          url: https://www.myphysicslab.com/engine2D/collision-en.html
+          by: Erik Neumann
+          kind: article
+          note: A physics engine that you can poke, with the maths behind each bounce.
+
+        - title: Inigo Quilez's articles
+          url: https://iquilezles.org/articles/
+          by: Inigo Quilez
+          kind: blog
+          note: Short technical notes on drawing with maths, by the co-creator of Shadertoy. The program on this page uses one of them.
+
+    - name: ai
+      about: Programs that learn from examples, from a single neuron up to language models.
+      also: artificial intelligence, machine learning, ml, deep learning, neural networks, llm
+      ideas:
+        - name: Learning
+          text: "Guess, measure the mistake, and change the numbers a little."
+        - name: Layers
+          text: "Simple steps, stacked deep, find patterns in patterns."
+        - name: Attention
+          text: "Each word looks at the others to find out what it means."
+        - name: Care
+          text: "A model repeats what it saw, the good and the bad."
+      picks:
+        - "Neural Networks: Zero to Hero"
+        - "CNN Explainer"
+        - "Reinforcement Learning: An Introduction"
+      companions:
+        - label: See how a transformer works
+          title: "The Illustrated Transformer"
+        - label: Build a small language model
+          title: "Neural Networks: Zero to Hero"
+      entries:
+        - title: "Neural Networks: Zero to Hero"
+          url: https://karpathy.ai/zero-to-hero.html
+          by: Andrej Karpathy
+          kind: video
+          note: You write a neural network by hand on camera, then keep going until you have a small GPT.
+          visual: backprop
+        - title: Neural Networks and Deep Learning
+          url: http://neuralnetworksanddeeplearning.com/
+          by: Michael Nielsen
+          kind: book
+          note: A short book that teaches a network to read handwriting, and explains why it works.
+          visual: digit-reader
+        - title: The Illustrated Transformer
+          url: https://jalammar.github.io/illustrated-transformer/
+          by: Jay Alammar
+          kind: article
+          note: Explains the model behind ChatGPT with drawings, one matrix at a time.
+
+        - title: "Transformers: a Primer"
+          url: https://www.columbia.edu/~jsl2239/transformers.html
+          by: Justin Seonyong Lee
+          kind: article
+          note: The transformer with every matrix and its size written down.
+
+        - title: CNN Explainer
+          url: https://poloclub.github.io/cnn-explainer/
+          by: Polo Club, Georgia Tech
+          kind: tool
+          note: Watch a picture pass through every layer of a small vision network, live.
+          visual: convolution
+        - title: Deep Learning
+          url: https://www.deeplearningbook.org/
+          by: Ian Goodfellow, Yoshua Bengio and Aaron Courville
+          kind: book
+          note: The textbook of the field, free on its own site.
+          visual: descent
+        - title: MLU-Explain
+          url: https://mlu-explain.github.io/
+          by: Amazon
+          kind: article
+          note: "Visual essays on the basics: decision trees, bias, precision, and more."
+
+        - title: colah's blog
+          url: https://colah.github.io/
+          by: Christopher Olah
+          kind: blog
+          note: The clearest pictures of neural networks that anyone has drawn.
+
+        - title: "Reinforcement Learning: An Introduction"
+          url: http://incompleteideas.net/book/the-book-2nd.html
+          by: Richard Sutton and Andrew Barto
+          kind: book
+          note: The standard textbook on learning by trial and error, free from the authors.
+          visual: grid-world
+        - title: Foundations of Large Language Models
+          url: https://arxiv.org/abs/2501.09223
+          by: Tong Xiao and Jingbo Zhu
+          kind: book
+          note: How language models are trained, prompted and aligned, in one long and careful text.
+          visual: attention
+        - title: Foundations of Computer Vision
+          url: https://visionbook.mit.edu/
+          by: Antonio Torralba, Phillip Isola and William Freeman
+          kind: book
+          note: MIT's modern textbook on teaching computers to see.
+          visual: edges
+        - title: AI Agents Course
+          url: https://huggingface.co/learn/agents-course/unit0/introduction
+          by: Hugging Face
+          kind: course
+          teacher: pointing
+          note: Build programs that let a language model use tools.
+          visual: agent-loop
+        - title: Understanding Prioritized Experience Replay
+          url: https://danieltakeshi.github.io/2019/07/14/per/
+          by: Daniel Seita
+          kind: article
+          note: One idea from reinforcement learning, explained all the way down to the data structure.
+
+        - title: Distributional RL
+          url: https://mtomassoli.github.io/2017/12/08/distributional_rl/
+          by: Massimiliano Tomassoli
+          kind: article
+          note: Why learning the whole range of rewards beats learning the average.
+
+        - title: Distinctive Image Features from Scale-Invariant Keypoints
+          url: https://www.cs.ubc.ca/~lowe/papers/ijcv04.pdf
+          by: David Lowe
+          kind: paper
+          note: SIFT, the 2004 paper that let computers match photos before deep learning did.
+
+        - title: Distill
+          url: https://distill.pub/
+          by: Distill
+          kind: article
+          note: A journal of interactive papers that explain machine learning clearly. No longer publishing, still worth reading.
+
+        - title: Sebastian Raschka's blog
+          url: https://sebastianraschka.com/
+          by: Sebastian Raschka
+          kind: blog
+          note: Careful articles on how current language models are built.
+
+        - title: Simon Willison's Weblog
+          url: https://simonwillison.net/
+          by: Simon Willison
+          kind: blog
+          note: What is new in AI, tested by someone who writes everything down.
+
+        - title: Ethics of AI
+          url: https://ethics-of-ai.mooc.fi/
+          by: University of Helsinki
+          kind: course
+          teacher: explaining
+          note: What we should and should not build. A free course with no maths.
+          show: |-
+            who is responsible?
+
+            who gets to decide?
+
+            what should never
+            be built?
